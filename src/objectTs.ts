@@ -5,9 +5,28 @@ const payment = {
 }
 
 // typescript behind the scene always infer this
+// jab bhi property infer hoti hat typescript me then ham end me semicolon lgate hai 
 
-{
-  orderid : string;
-  paymentId : string;
-  status : boolean;
+// {
+//   orderid : string;
+//   paymentId : string;
+//   status : boolean;
+// }
+
+
+// declarig the object types
+
+let user: {
+  name: string;
+  age : number;
+  gender : string;
+  isAdult: boolean 
 }
+ // now create a user object
+
+user = {
+   name: "Jisu",
+   age : 22,
+   gender : "Male",
+   isAdult : true
+ }
