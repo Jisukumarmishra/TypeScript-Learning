@@ -30,3 +30,18 @@ user = {
    gender : "Male",
    isAdult : true
  }
+
+ // alia object of typescript
+
+ type payment = {
+  name : string;
+  age : number;
+  paymentStatus : string[]
+ }
+
+const userPayment: payment = {
+   name : "Jisu",
+   age : 22,
+   paymentStatus : ["success", "failed", "pending"]
+ }
+ 
