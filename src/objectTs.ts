@@ -44,4 +44,12 @@ const userPayment: payment = {
    age : 22,
    paymentStatus : ["success", "failed", "pending"]
  }
+
+
+ type animal = {name : string};
+ let smallAnimal: animal = {name : "cat"}
+
+ let bigAnimal = {name : "elephant", size : 45}
+
+ smallAnimal = bigAnimal;
  
